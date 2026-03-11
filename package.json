@@ -9,6 +9,13 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@ai-sdk/openai": "^3.0.41",
+    "@ai-sdk/react": "^3.0.118",
+    "@composio/core": "^0.6.4",
+    "@composio/google": "^0.6.4",
+    "@composio/vercel": "^0.6.4",
+    "@google/genai": "^1.44.0",
+    "ai": "^6.0.116",
     "next": "16.1.6",
     "react": "19.2.3",
     "react-dom": "19.2.3"
